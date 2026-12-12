@@ -1,7 +1,7 @@
 {
   "version": 1,
   "device": "gpd",
-  "updatedAt": "2026-12-10T04:26:43.304Z",
+  "updatedAt": "2026-12-12T06:47:24.150Z",
   "daily": [
     {
       "agent": "all",
@@ -2523,24 +2523,68 @@
       "period": "2026-12-08",
       "totalCost": 0.0767878,
       "totalTokens": 333039
+    },
+    {
+      "agent": "all",
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 9929600,
+      "inputTokens": 452088,
+      "metadata": {
+        "agents": [
+          "codex"
+        ]
+      },
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 9929600,
+          "cost": 1.148433,
+          "inputTokens": 452088,
+          "modelName": "gpt-6.1-terra",
+          "outputTokens": 39973,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 9915776,
+              "inputTokens": 431897,
+              "outputTokens": 39959,
+              "tier": "standard"
+            },
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 13824,
+              "inputTokens": 20191,
+              "outputTokens": 14,
+              "tier": "unknown"
+            }
+          ]
+        }
+      ],
+      "modelsUsed": [
+        "gpt-6.1-terra"
+      ],
+      "outputTokens": 39973,
+      "period": "2026-12-10",
+      "totalCost": 1.148433,
+      "totalTokens": 10421661
     }
   ],
   "totals": {
     "cacheCreationTokens": 13347574,
-    "cacheReadTokens": 1944829197,
-    "inputTokens": 55488328,
-    "outputTokens": 6870996,
-    "totalCost": 1303.1370344000002,
-    "totalTokens": 2020536095
+    "cacheReadTokens": 1954758797,
+    "inputTokens": 55940416,
+    "outputTokens": 6910969,
+    "totalCost": 1304.2854674,
+    "totalTokens": 2030957756
   },
   "tools": [
     [
       "Claude Code",
-      417.29841875000034
+      417.2984187500001
     ],
     [
       "Codex",
-      885.8386156499998
+      886.9870486499999
     ]
   ]
 }
