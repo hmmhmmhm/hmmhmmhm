@@ -1,7 +1,7 @@
 {
   "version": 1,
   "device": "gpd",
-  "updatedAt": "2026-12-17T09:19:15.952Z",
+  "updatedAt": "2026-12-21T01:26:52.951Z",
   "daily": [
     {
       "agent": "all",
@@ -2567,24 +2567,68 @@
       "period": "2026-12-10",
       "totalCost": 1.148433,
       "totalTokens": 10421661
+    },
+    {
+      "agent": "all",
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 25914166,
+      "inputTokens": 222952,
+      "metadata": {
+        "agents": [
+          "codex"
+        ]
+      },
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 25914166,
+          "cost": 14.5223224,
+          "inputTokens": 222952,
+          "modelName": "gpt-6.3-astra",
+          "outputTokens": 59326,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 24870531,
+              "inputTokens": 182248,
+              "outputTokens": 50902,
+              "tier": "standard"
+            },
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 1043635,
+              "inputTokens": 40704,
+              "outputTokens": 8424,
+              "tier": "unknown"
+            }
+          ]
+        }
+      ],
+      "modelsUsed": [
+        "gpt-6.3-astra"
+      ],
+      "outputTokens": 59326,
+      "period": "2026-12-17",
+      "totalCost": 14.5223224,
+      "totalTokens": 26196444
     }
   ],
   "totals": {
     "cacheCreationTokens": 13347574,
-    "cacheReadTokens": 1954758797,
-    "inputTokens": 55940416,
-    "outputTokens": 6910969,
-    "totalCost": 1304.2854674,
-    "totalTokens": 2030957756
+    "cacheReadTokens": 1980672963,
+    "inputTokens": 56163368,
+    "outputTokens": 6970295,
+    "totalCost": 1318.8077898000001,
+    "totalTokens": 2057154200
   },
   "tools": [
     [
       "Claude Code",
-      417.2984187500001
+      417.2984187500002
     ],
     [
       "Codex",
-      886.9870486499999
+      901.5093710499999
     ]
   ]
 }
