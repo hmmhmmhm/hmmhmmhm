@@ -1,7 +1,7 @@
 {
   "version": 1,
   "device": "gpd",
-  "updatedAt": "2026-12-22T05:06:06.235Z",
+  "updatedAt": "2026-12-24T10:14:45.324Z",
   "daily": [
     {
       "agent": "all",
@@ -2611,24 +2611,98 @@
       "period": "2026-12-17",
       "totalCost": 14.5223224,
       "totalTokens": 26196444
+    },
+    {
+      "agent": "all",
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 6504168,
+      "inputTokens": 100425,
+      "metadata": {
+        "agents": [
+          "codex"
+        ]
+      },
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 6504168,
+          "cost": 4.0461472,
+          "inputTokens": 100425,
+          "modelName": "gpt-6.3-astra",
+          "outputTokens": 16027,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 6504168,
+              "inputTokens": 100425,
+              "outputTokens": 16027,
+              "tier": "standard"
+            }
+          ]
+        }
+      ],
+      "modelsUsed": [
+        "gpt-6.3-astra"
+      ],
+      "outputTokens": 16027,
+      "period": "2026-12-22",
+      "totalCost": 4.0461472,
+      "totalTokens": 6620620
+    },
+    {
+      "agent": "all",
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 29971,
+      "inputTokens": 11581,
+      "metadata": {
+        "agents": [
+          "codex"
+        ]
+      },
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 29971,
+          "cost": 0.12075639999999999,
+          "inputTokens": 11581,
+          "modelName": "gpt-6.3-astra",
+          "outputTokens": 403,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 29971,
+              "inputTokens": 11581,
+              "outputTokens": 403,
+              "tier": "standard"
+            }
+          ]
+        }
+      ],
+      "modelsUsed": [
+        "gpt-6.3-astra"
+      ],
+      "outputTokens": 403,
+      "period": "2026-12-24",
+      "totalCost": 0.12075639999999999,
+      "totalTokens": 41955
     }
   ],
   "totals": {
     "cacheCreationTokens": 13347574,
-    "cacheReadTokens": 1980672963,
-    "inputTokens": 56163368,
-    "outputTokens": 6970295,
-    "totalCost": 1318.8077898000001,
-    "totalTokens": 2057154200
+    "cacheReadTokens": 1987207102,
+    "inputTokens": 56275374,
+    "outputTokens": 6986725,
+    "totalCost": 1322.9746934,
+    "totalTokens": 2063816775
   },
   "tools": [
     [
       "Claude Code",
-      417.2984187500002
+      417.2130779500002
     ],
     [
       "Codex",
-      901.5093710499999
+      905.7616154499998
     ]
   ]
 }
